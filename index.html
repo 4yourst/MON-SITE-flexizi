@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Flexizi - Accueil</title>
+    <!-- Lien vers la feuille de style CSS -->
+    <link rel="stylesheet" href="stylesstyle.css">
+
+    <!-- Styles spécifiques pour la vidéo de fond -->
+    <style>
+        .hero-video-container {
+            position: relative; /* Base pour le positionnement absolu de la vidéo */
+            height: 450px; /* Hauteur de la bannière */
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            /* Le padding/margin intérieur sera géré par .container */
+        }
+        .hero-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 1; /* Derrière le contenu */
+        }
+        .video-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.6); /* Overlay sombre pour contraste et lisibilité */
+            z-index: 2;
+        }
+        .hero-content-container {
+            position: relative;
+            z-index: 3; /* Au-dessus de la vidéo et de l'overlay */
+            color: white; 
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- En-tête (Header) -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <img src="flexizi-removebg-preview (1).png" alt="logo IT-FLEXIZI" style="height: 90px;">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li><a href="a_propos.html">À Propos</a></li>
+                    <li><a href="solutions.html">Solutions</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Héros (Bannière) - Mise à jour avec la vidéo de fond -->
+        <section class="hero hero-video-container">
+            <!-- Élément Vidéo de Fond -->
+            <video autoplay loop muted playsinline class="hero-video">
+                <!-- Utilisez le fichier flexizi.mp4 -->
+                <source src="baniere.mp4" type="video/mp4">
+            </video>
+            
+            <!-- Overlay pour améliorer la lisibilité du texte -->
+            <div class="video-overlay"></div>
+            
+            <!-- Contenu Textuel et Bouton (doit rester au-dessus de la vidéo) -->
+            <div class="container hero-content-container">
+                <div class="hero-text">
+                    <h1>L'Excellence Numérique pour Votre Entreprise</h1>
+                    <p>Spécialisés en cybersécurité, transformation digitale et infrastructures réseaux, nous sommes votre partenaire technologique de confiance.</p>
+                    <a href="solutions.html" class="btn btn-primary">Découvrir Nos Solutions</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Services Clés -->
+        <section class="services">
+            <div class="container">
+                <h2 class="section-title">Nos Domaines d'Expertise</h2>
+                
+                <div class="solution-grid">
+                    
+                    <!-- Carte 1: Cybersécurité -->
+                    <div class="card">
+                        <div class="card-icon">🔒</div>
+                        <h3>Cybersécurité Avancée</h3>
+                        <p>Protégez vos actifs numériques avec des solutions de sécurité de pointe (Firewalls, EDR, SOC).</p>
+                    </div>
+                    
+                    <!-- Carte 2: Transformation Digitale -->
+                    <div class="card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Transformation Digitale</h3>
+                        <p>Accélérez votre croissance et optimisez vos processus grâce à des stratégies numériques innovantes.</p>
+                    </div>
+                    
+                    <!-- Carte 3: Infrastructure Réseau -->
+                    <div class="card">
+                        <div class="card-icon">🌐</div>
+                        <h3>Infrastructure & Datacenter</h3>
+                        <p>Conception et maintenance de réseaux robustes et de centres de données haute performance.</p>
+                    </div>
+                    
+                    <!-- Carte 4: Cloud Computing -->
+                    <div class="card">
+                        <div class="card-icon">☁️</div>
+                        <h3>Solutions Cloud</h3>
+                        <p>Migration et gestion de vos services sur les plateformes Cloud (privé, public, hybride).</p>
+                    </div>
+
+                    <!-- Carte 5: Téléphonie IP -->
+                    <div class="card">
+                        <div class="card-icon">📞</div>
+                        <h3>Téléphonie et Contact Center</h3>
+                        <p>Mettez en place des systèmes de communication unifiés (VoIP, PABX) pour une collaboration efficace.</p>
+                    </div>
+
+                    <!-- Carte 6: Support et Maintenance -->
+                    <div class="card">
+                        <div class="card-icon">🛠️</div>
+                        <h3>Support et Maintenance IT</h3>
+                        <p>Assistance technique rapide et proactive pour garantir la continuité de votre activité 24/7.</p>
+                    </div>
+            </div>
+        </section>
+
+        <!-- Section Qui Sommes Nous (CTA) -->
+        <section class="partners" style="background-color: white;">
+            <div class="container" style="text-align: left;">
+                <h2 class="section-title" style="text-align: center;">Notre Engagement</h2>
+                <div style="display: flex; gap: 40px; align-items: center;">
+                    <img src="equipe.jpg" alt="Image de l'équipe travaillant" style="width: 40%; max-width: 400px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                    <div>
+                        <h3 style="font-size: 1.8em; color: var(--color-primary);">Une Expertise Certifiée à Votre Service</h3>
+                        <p style="margin-top: 15px;">Depuis notre création, nous nous engageons à fournir des solutions IT sur mesure, fiables et évolutives. Notre équipe de professionnels certifiés est prête à relever vos défis les plus complexes pour vous aider à atteindre l'excellence opérationnelle.</p>
+                        <a href="a_propos.html" class="btn btn-primary">En Savoir Plus sur Nous</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Section Partenaires -->
+        <section class="partners">
+            <div class="container">
+                <h2 class="section-title">Nos Partenaires Technologiques</h2>
+                <div class="partner-logo-container">
+                    <!-- Utilisation d'URLs pour simuler des logos dans le dossier /images/ -->
+                    <img src="microsoft.jpg" alt="Logo Partenaire Microsoft">
+                    <img src="cisco-removebg-preview.png" alt="Logo Partenaire Cisco">
+                    <img src="fortinet.jpg" alt="Logo Partenaire Fortinet">
+                    <img src="dell.jpg" alt="Logo Partenaire Dell">
+                    <img src="vmware.jpg" alt="Logo Partenaire Vmware">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de Page (Footer) -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>IT-FLEXIZI</h4>
+                    <p>Votre partenaire IT pour l'avenir.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="https://www.facebook.com/p/Flexizi-TECH-61569421407339/"><span style="font-size: 1.2em;">f</span></a>
+                        <a href="https://www.instagram.com/flexizi_technologies/"><span style="font-size: 1.2em;">IG</span></a>
+                        <a href="https://www.linkedin.com/posts/flexizi-tech_la-transformation-digitale-en-c%C3%B4te-divoire-activity-7284235338493906944-mvcN/?originalSubdomain=fr"><span style="font-size: 1.2em;">in</span></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="a_propos.html">Notre Histoire</a></li>
+                        <li><a href="solutions.html">Services et Prestations</a></li>
+                        <li><a href="blog.html">Actualités</a></li>
+                        <li><a href="contact.html">Demande de Devis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contactez-Nous</h4>
+                    <address style="font-style: normal;">
+                        <p>Abidjan, Côte d'Ivoire</p>
+                        <p>Téléphone: +225 07 40 65 38 20</p>
+                        <p>Email: contact@itflexizi.ci</p>
+                    </address>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="line-height: 1.5;">Recevez nos dernières innovations directement dans votre boîte mail.</p>
+                    <form style="margin-top: 10px;">
+                        <input type="email" placeholder="Votre email" style="width: 100%; padding: 8px; border: none; border-radius: 4px; margin-bottom: 10px; color: var(--color-text);">
+                        <button type="submit" class="btn btn-primary" style="padding: 8px 15px; width: 100%; margin-top: 0;">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 IT-FLEXIZI. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
